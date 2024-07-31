@@ -1,3 +1,4 @@
+# Technical Report: Password Reset Functionality for BART's Internal Help Desk Chatbot
 
 ## 1. Introduction
 
@@ -44,6 +45,8 @@ The proposed password reset functionality will follow this flow:
 - **User Identification:** Users provide their username or email address associated with the selected service.
 - **User Input Verification:** The system verifies the provided username or email address.
 - **OTP Generation and Delivery:** Upon successful verification, an OTP is generated and sent to the user’s registered email address. This OTP is required to complete the password reset process.
+
+For visual aids illustrating this flow, please refer to the [Figma](https://www.figma.com/proto/PY16GuwiHSIZhA1ASGUpG6/Presentation?page-id=762%3A9630&node-id=762-9881&viewport=928%2C458%2C0.17&t=xVkoYYng3ydmMbh5-1&scaling=contain&content-scaling=fixed) designs.
 
 ## 4. Future Features
 
