@@ -1,4 +1,3 @@
-# Technical Report: Password Reset Functionality for BART's Internal Help Desk Chatbot
 
 ## 1. Introduction
 
