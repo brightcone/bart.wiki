@@ -46,7 +46,7 @@ The proposed installation functionality will follow this flow:
 4. **Ticket Creation:** The chatbot generates a support ticket and sends it to the help desk team.
 5. **Status Tracking:** Users receive updates on the ticket status and can track the progress of their installation request through the chatbot.
 
-For visual aids illustrating this flow, please refer to the Figma designs.
+For visual aids illustrating this flow, please refer to the [Figma](https://www.figma.com/proto/PY16GuwiHSIZhA1ASGUpG6/Presentation?page-id=762%3A9630&node-id=795-14585&viewport=928%2C458%2C0.17&t=xVkoYYng3ydmMbh5-1&scaling=contain&content-scaling=fixed) designs.
 
 ## 4. Future Features
 
