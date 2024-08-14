@@ -1,4 +1,3 @@
-# Managing Hardware and Software Installation
 
 ## 1. Introduction
 
