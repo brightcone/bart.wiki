@@ -42,7 +42,7 @@ The meeting focused on recent updates and requests for the BART LLM project, par
 ### 5. Next Steps
 - **For Data Access**: Garrett will coordinate with Thomas to manage data transfer to the server for indexing and training.
 - **For OneLogin API Integration**: A meeting is scheduled to secure approval for OneLogin API access.
-- **For RemedyForce API Setup**: Tulsi will reach out to Kathy Kelly to obtain access and facilitate API connectivity.
+- **For RemedyForce API Setup**: Reach out to Kathy Kelly to obtain access and facilitate API connectivity.
 
 ---
 
