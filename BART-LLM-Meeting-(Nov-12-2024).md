@@ -46,6 +46,6 @@ The meeting focused on recent updates and requests for the BART LLM project, par
 
 ---
 
-## Conclusion
+## Summary
 The team made progress in accessing the on-prem servers and preparing for data integration with the LLM. There was a consensus on implementing facial recognition for password reset with the understanding that edge cases would continue to rely on Help Desk support. Action items were assigned for data transfer, OneLogin API integration, and RemedyForce API configuration.
 
