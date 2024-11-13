@@ -1,4 +1,3 @@
-
 # BART LLM Meeting Report  
 **Date:** November 12, 2024  
 
@@ -22,7 +21,8 @@ The meeting focused on recent updates and requests for the BART LLM project, par
     - Currently, users locked out of all devices have to contact the Help Desk, which verifies identity through video calls or supervisor approvals.
     - Implementing facial recognition as an alternative solution was discussed, with emphasis on verifying users even when they are unable to access email.
 - **Suggested Solutions**:
-    - Utilizing the OneLogin API to streamline password resets and allow users to reset directly from an app.
+    - Utilizing the OneLogin API to streamline password resets and allow users to reset directly from an app.  
+      - **Documentation Reference**: [OneLogin API: Set Password in Clear Text](https://developers.onelogin.com/api-docs/1/users/set-password-in-cleartext)
     - Implementing text-based links sent to a registered device, allowing facial authentication for password resets.
 - **Concerns**:
     - Potential issues with outdated user photos and challenges for employees without mobile devices.
@@ -38,6 +38,7 @@ The meeting focused on recent updates and requests for the BART LLM project, par
 - **Actions Required**:
     - Approvals for API access are pending; internal requests have been initiated.
     - Assistance from Kathy Kelly was suggested to streamline access setup and API key creation.
+    - **Documentation Reference**: [RemedyForce REST API](https://docs.bmc.com/docs/remedyforce/201802/en/remedyforce-rest-api-801357497.html)
 
 ### 5. Next Steps
 - **For Data Access**: Garrett will coordinate with Thomas to manage data transfer to the server for indexing and training.
@@ -48,4 +49,3 @@ The meeting focused on recent updates and requests for the BART LLM project, par
 
 ## Summary
 The team made progress in accessing the on-prem servers and preparing for data integration with the LLM. There was a consensus on implementing facial recognition for password reset with the understanding that edge cases would continue to rely on Help Desk support. Action items were assigned for data transfer, OneLogin API integration, and RemedyForce API configuration.
-
